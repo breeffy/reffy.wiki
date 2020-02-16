@@ -12,8 +12,21 @@ RocksDB uses LSM-tree and is widely adopted by many databases are storage engine
 ### WiscKey
 **WiscKey** is a persistent LSM-tree-based key-value store, optimized for SSD storages.
 Claims to be faster than LevelDB and RocksDB.
-
 [WiscKey: Separating Keys from Values in SSD-Conscious Storage](https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf)
+### HaloDB
+1. [HaloDB Source Code](https://github.com/yahoo/HaloDB)
+2. [Introducing HaloDB](https://yahoodevelopers.tumblr.com/post/178250134648/introducing-halodb-a-fast-embedded-key-value)
+
+## Embedded key-value stores
+### libmdbx
+libmdbx is a embeddable key-value ACID database without WAL.
+
+1. [libmdbx source code](https://github.com/leo-yuriev/libmdbx)
+
+### Sophia
+Sophia is a transactional MVCC key-value/row storage library.
+
+1. [Sophia source code](https://github.com/pmwkaa/sophia)
 
 ## Distributed consensus algorithms
 ### Raft
